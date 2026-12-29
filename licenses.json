@@ -1,13 +1,1 @@
-{
-  "licenses": {
-    "TEST001": {
-      "machine": "009A-A064-F4E3-B732",
-      "note": "ui test"
-    },
-    "KH9999": {
-      "machine": "AAAA-BBBB-CCCC-DDDD",
-      "note": "Khach demo",
-      "updatedAt": "2026-12-29T00:43:03.781Z"
-    }
-  }
-}
+{"licenses":{}}
